@@ -18,11 +18,30 @@ h1{font-size:clamp(42px,7vw,82px);line-height:.98;letter-spacing:-.055em;margin:
 .quote{font-size:25px;line-height:1.25;letter-spacing:-.02em;border-left:3px solid var(--ink);padding-left:20px;margin:30px 0}.note{font-size:13px;color:var(--muted)}
 .footer{padding:40px 0;color:var(--muted);font-size:13px;text-align:center}
 @media(max-width:800px){nav{justify-content:flex-start;padding:0 8px}.panel{padding:30px 22px;border-radius:20px}.grid,.grid2{grid-template-columns:1fr}.timeline{grid-template-columns:70px 1fr}section{min-height:auto;padding:28px 0}h1{font-size:48px}}
+
+/* Shared portfolio visual system: deep plum, aubergine and warm white. */
+:root{--bg:#100817;--ink:#f7f0f8;--muted:#c0b1c9;--line:#49334f;--card:#211529;--soft:#351d40}
+body{background:radial-gradient(ellipse at 84% 4%,rgba(111,27,107,.22),transparent 35%),#100817;color:#f7f0f8}
+nav{background:rgba(16,8,23,.95);border-bottom-color:#49334f}
+nav a{color:#d3c5da}
+nav a:hover{background:#321a40;color:#fff}
+nav .back-portfolio{border-color:#704b7a;color:#e39ada}
+.panel,.card{background:#211529;border-color:#49334f;box-shadow:0 12px 38px rgba(0,0,0,.2)}
+h1,h2,h3,strong{color:#fbf5fc}
+p{color:#cfc1d7}
+.lead{color:#ded1e4}
+.kicker,.eyebrow,.label,.day{color:#e39ada}
+.metric{color:#fff}
+.flow span{background:#351d40;color:#e5d4eb}
+.bar{border-left-color:#704b7a}
+.quote{border-left-color:#bb55cb;color:#dfd2e5}
+.note,.footer{color:#bfaec8}
+
 </style>
 </head>
 <body>
 <nav>
-<a href="#top">Overview</a><a href="#s1">01 Problem</a><a href="#s2">02 Decision</a><a href="#s3">03 Product</a><a href="#s4">04 Build</a><a href="#s5">05 Iterate</a><a href="#s7">06 Ownership &amp; Takeaway</a><a class="back-portfolio" href="index.html">← Back to Portfolio</a>
+<a href="#top">Overview</a><a href="#s1">01 Problem</a><a href="#s2">02 Decision</a><a href="#s3">03 Product</a><a href="#s4">04 Build</a><a href="#s5">05 Iterate</a><a href="#s7">06 Ownership &amp; Takeaway</a><a href="#portfolio-context">07 Portfolio</a><a class="back-portfolio" href="index.html">← Back to Portfolio</a>
 </nav>
 <main id="top">
 
@@ -105,6 +124,12 @@ h1{font-size:clamp(42px,7vw,82px);line-height:.98;letter-spacing:-.055em;margin:
 
 </div></section>
 
+<section id="portfolio-context"><div class="panel"><div class="kicker">07 / Broader Maruti Suzuki delivery portfolio</div><h2>WICS was one part of a wider NPD and Industry 4.0 portfolio.</h2><p class="lead">Across 12 Greenfield and Brownfield NPD projects, I also led capacity-up execution, engineering change governance and multiple shop-floor technology initiatives.</p><div class="grid">
+<div class="card"><div class="label">NPD portfolio</div><div class="metric">12 projects</div><p>Led Greenfield and Brownfield NPD programs across multiple vehicle models, managing integrated plans, requirements, schedules, procurement, cross-functional stakeholders and Stage-Gate governance.</p></div>
+<div class="card"><div class="label">Capacity-up program</div><div class="metric">207K → 250K</div><p>Scaled annual line productivity by 21% to 250,000 vehicles per year and reduced cycle time by 18%, supported by capacity and performance reporting.</p></div>
+<div class="card"><div class="label">Agile engineering change management</div><div class="metric">570+ ECNs</div><p>Coordinated Scrum-based execution across eight running vehicle-model programs over two years, supporting engineering compliance and timely deployment.</p></div>
+<div class="card"><div class="label">Industry 4.0 initiatives</div><div class="metric">14% → 3%</div><p>Across WICS weld-quality monitoring, laser-based sealer monitoring and AGV-enabled material movement: reduced weld-quality downtime, unlocked capacity equivalent to 98 additional units per day, reduced vehicle cycle time by five seconds and AGV waiting time by 2,400 seconds per day.</p></div>
+</div></div></section>
 <section id="s7"><div class="panel">
 <div class="kicker">06 / Ownership & Takeaway</div>
 <h2>Product Management + Project Leadership</h2>
